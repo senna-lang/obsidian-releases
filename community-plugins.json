@@ -30651,5 +30651,12 @@
     "author": "michellegdyason",
     "description": "This plugin has not been manually reviewed by Obsidian staff. Preview and apply bulk vault reorganization plans for notes, attachments, templates, canvases, and other files.",
     "repo": "michellegdyason/vault-reorganizer"
+  },
+  {
+    "id": "graph-context-for-claude-code",
+    "name": "Graph Context for Claude Code",
+    "author": "senna-lang",
+    "description": "Claude Code IDE integration (/ide) for Obsidian that pushes your selection with expanded graph context: embeds inlined, wikilinks summarized, heading path, and backlinks.",
+    "repo": "senna-lang/graph-context-for-claude-code"
   }
 ]
